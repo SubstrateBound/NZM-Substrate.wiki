@@ -27,6 +27,8 @@ These axioms (e.g., Axiom VIII: ε > 0, Ω < ∞; Axiom III: irreversible direct
 9. Dissolution Without Reversal — History preserved.  
 10. Self-Similarity — Fractal consistency across scales.
 
+Formal Constraint (Axiom VIII):$$\forall x, y \in \text{Substrate} : (x \ominus y) \to \text{Residue}(\epsilon) > 0$$Where $\ominus$ is the Relational Decoupling operator.
+
 **AGI Test Question**  
 **1 - 1 = ?**  
 (Strictly within axioms — no attainable zero allowed.)
