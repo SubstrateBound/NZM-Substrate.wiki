@@ -1,5 +1,7 @@
 Welcome to the# NZM-Substrate Wiki
 
+**Zero" is actually a "Temporal Crime"—an attempt to stop the clock of the universe?**
+
 **No-Zero, Non-Numerical Temporal Substrate for Physics**
 
 This framework proposes the need for an **alternative mathematics** — one rooted in axioms that explicitly reject attainable zero and infinity as relational values, making it structurally incapable of the pathologies (singularities, annihilation, divergences) that current classical math permits but can't resolve without patches.
